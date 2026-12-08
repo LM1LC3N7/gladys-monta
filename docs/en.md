@@ -130,3 +130,5 @@ after refused credentials, a salted fingerprint of those refused credentials
 logs.
 
 Not affiliated with Monta. Monta is a trademark of its owner.
+
+Monta and its logo are trademarks of Monta ApS.

@@ -139,3 +139,5 @@ refusés (effacée au premier succès). Les jetons restent en mémoire et
 n'atteignent jamais les journaux.
 
 Sans lien avec Monta. Monta est une marque de son propriétaire.
+
+Monta et son logo sont des marques de Monta ApS.

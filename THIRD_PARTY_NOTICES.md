@@ -43,5 +43,6 @@ SOFTWARE.
 ```
 
 The Monta public API itself is documented by Monta at
-<https://docs.public-api.monta.com>. Monta is a trademark of its owner; this
-integration is not affiliated with Monta.
+<https://docs.public-api.monta.com>. This integration is not affiliated with Monta.
+
+Monta and its logo are trademarks of Monta ApS.

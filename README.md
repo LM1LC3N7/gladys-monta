@@ -56,3 +56,5 @@ Tests use the SDK's fake Gladys and a fake Monta API (no network). See
 
 Apache-2.0 (see [LICENSE](LICENSE)). Parts ported from monta-python are under
 the MIT license of their author (see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
+
+Monta and its logo are trademarks of Monta ApS.

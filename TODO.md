@@ -132,3 +132,4 @@ up to date at the end of every milestone.
 - The status after a failed read of the charges names the scope only for a
   403; an outage says the charges are unavailable and when they are tried
   again.
+- 2026-12-08 — Logo: permitted; header logo of https://monta.com (/images/monta-logo.svg, saved as is, white on a dark card); https://monta.com/en/monta-brand-guidelines/ offers the logos as is to partners for co-branded materials, https://monta.com/en/legal-risk-compliance/terms-of-use/ has no logo prohibition for third parties; holder read there: Monta ApS.
